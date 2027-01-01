@@ -1,0 +1,41 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+a.out
+a.exe
+
+# Compiled object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.dSYM/
+*.ilk
+
+# Build directories
+build/
+bin/
+dist/
+cmake-build-*/
+
+# IDE and editor settings
+.vscode/
+.idea/
+.vs/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and secrets
+.env
+.env.*
