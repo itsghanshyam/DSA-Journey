@@ -4,10 +4,17 @@
 *.app
 a.out
 a.exe
+/Foundations/Vectors/vector
 
 # Compiled object files
 *.o
 *.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.class
 
 # Debug files
 *.pdb
@@ -39,3 +46,12 @@ desktop.ini
 # Environment and secrets
 .env
 .env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+credentials.json
+secrets.json
